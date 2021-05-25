@@ -1,1 +1,1 @@
-Welcome to the HKAdministration wiki!
+A Bevezetés a témaválasztás indoklását és a megoldandó feladat rövid, közérthető leírását tartalmazza.
