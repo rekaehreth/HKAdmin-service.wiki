@@ -61,7 +61,7 @@ A szoftverben által tárolt adatok védelmének mértéke az illetéktelen hozz
 - 1000 alatti felhasználó
 - A szoftver használata a felhasználók részéről alapszintű informatikai tudás szükséges
 ### Fejlesztési: 
-- Fejlesztés módszertana // TODO ?? 
+- Fejlesztés módszertana: pánik, halogatás és káosz // TODO ?? 
 - Fejlesztés nyelve: TypeScript 
 - Felhasznált könyvtárak: 
     - TypeORM
@@ -69,7 +69,7 @@ A szoftverben által tárolt adatok védelmének mértéke az illetéktelen hozz
     - MapBox
 - Eszköztár: 
     - Fejlesztőkörnyezet: Visual Studio Code 
-    - Raspberry Pie // TODO ? 
+    - Raspberry Pi // TODO ? 
 - Programozási paradigma // TODO 
 ## Külső követelmények
 ### Jogszabályoknak történő megfelelés
