@@ -35,47 +35,51 @@
 ## Termék követelmények: 
 ### Hatékonyság (teljesítmény, méret): 
 - Jelentéktelen terhelés a processzor, memória és háttértár részére
-- Hálózatot igényel //TODO elaborate? 
+- A szoftver eléréséhez és használatához internetkapcsolat szükséges (a kényelmes használathoz ajánlott minimum: 3 Mbps) 
 ### Megbízhatóság
 - Szabványos használat esetén nem fordul elő hibajelenség, nem jelenik meg hibaüzenet
 - Hibás emberi bevitel esetén hibaüzenet és a bevitel megismétlése
-### Biztonság // TODO
-A szoftverben által tárolt adatok védelmének mértéke az illetéktelen hozzáféréssel szemben
+### Biztonság
+- A JWT autentikáció segítségével biztosított, hogy egy felhasználó adataihoz csak a bejelentkezett felhasználó férhessen hozzá
+- A felhasználók jelszavai az adatbázisban titkosítva kerülnek mentésre
+- Megfelelő jogosultság, szerepkör nélkül a felhasználó nem láthatja másik felhasználó adatait
+- Megfelelő jogosultság, szerepkör nélkül a felhasználó nem láthatja a sajátjától eltérő pénzügyi adminisztráció részleteit
 ### Hordozhatóság
 - A legtöbb böngészővel és interneteléréssel rendelkező személyi számítógépen és mobiltelefonon biztosított a használat
 - Nem igényel külön telepítést, azonnal használható
 ### Felhasználhatóság: 
 - Intuitív felhasználói felület, megfelelő instrukciókkal
 - Külön felhasználói leírás vagy segédlet nem szükséges a használatához
-- Akadálymentesség // TODO ? not in scope? 
 ## Menedzselési követelmények: 
-### Környezeti: // TODO elaborate
-- a rendszer által igényelt hardver erőforrások (minimális, ajánlott) // TODO
-- MySQL + TypeORM
-- NodeJS alatt NestJS server
-- Apache webserver frontend (lokálisan Angular kiszolgálójával)
-- a rendszer használatához szükséges további szoftverek, amelyekkel együttműködik // TODO
-### Működési: 
-- folyamatos futás, rendelkezésre állás
-- gyakori használat
-- 1000 alatti felhasználó
-- A szoftver használata a felhasználók részéről alapszintű informatikai tudás szükséges
+### Környezeti:
+- Az adatok tárolását egy MySQL adatbázis biztosítja
+- A szerver és az adatbázis közötti kapcsolat a TypeORM keretrendszer segítségével került megvalósításra
+- A NodeJS alapú szerver NestJS keretrendszert használ
+- A kliens kiszolgálása Apache webserveren keresztül történik, a tesztelés az Angular CLI által nyújtott virtuális gépen történt
+### Működési:
+- A szoftver folyamatos futás és rendelkezésre állás melletti gyakori, rövid idejű használatra lett optimalizálva
+- A szoftver egyszerre nagyjából 100 regisztrált felhasználó által történő egyidejű használatra lett felkészítve
+- A szoftver használatához a felhasználók részéről alapszintű informatikai tudás szükséges
 ### Fejlesztési: 
-- Fejlesztés módszertana: pánik, halogatás és káosz // TODO ?? 
+- Fejlesztés módszertana: Waterfall agilis elemekkel kiegészítve (pánik, halogatás és káosz) 
+    - Issue tracking a GitHub verziókövető platform segítségével
+    - Git verziókövetés 
+    - Continuous Integration a GitHub Actions szolgáltatás használatával
 - Fejlesztés nyelve: TypeScript 
 - Felhasznált könyvtárak: 
     - TypeORM
-    - Angular/Material
+    - Angular
+    - Material
     - MapBox
+    - JWT 
+    - Bcrypt
 - Eszköztár: 
     - Fejlesztőkörnyezet: Visual Studio Code 
-    - Raspberry Pi // TODO ? 
-- Programozási paradigma // TODO 
+    - Az alkalmazás kiszolgálása egy Raspberry Pi-on futtatott webszerveren keresztül történik
 ## Külső követelmények
 ### Jogszabályoknak történő megfelelés
-- GDPR
+- Az edzésre való jelentkezéssel a felhasználók az egyesület házirendjének értelmében beleegyeznek, hogy az egyesület az azonosításukra alkalmas adataikat _Az Európai Parlament és a Tanács (EU) 2016/679 rendelete a természetes személyeknek a személyes adatok kezelése tekintetében történő védelméről és az ilyen adatok szabad áramlásáról, valamint a 95/46/EK irányelv hatályon kívül helyezéséről (GDPR)_ értelmében tárolja, még abban az esetben is, ha nem regisztrált felhasználói az alkalmazásnak.  
+- A felhasználók a _Az Európai Parlament és a Tanács (EU) 2016/679 rendelete a természetes személyeknek a személyes adatok kezelése tekintetében történő védelméről és az ilyen adatok szabad áramlásáról, valamint a 95/46/EK irányelv hatályon kívül helyezéséről (GDPR)_ értelmében bármikor kérhetik adataik végleges törlését email címük megadásával az alkalmazáson keresztül, még akkor is, ha nem rendelkeznek regisztrált felhasználói fiókkal, azonban az adatok törlését az egyesület csak abban az esetben hajtja végre, amennyiben a felhasználónak teljesítetlen tartozása az egyesület felé nem áll fent. 
 ### Etikai kérdések a felhasználók adataival, és azok továbbadásával szemben
-### Tulajdonjogi kérdések a begyűjtött adatokkal, az esetleges külső fejlesztésekkel kapcsolatosan
-
-
-
+- A szoftver a begyűjtött adatokat harmadik fél felé nem továbbítja, így releváns etikai kérdések nem merülnek fel. 
+- A szoftverben begyűjtött és generált, a felhasználók azonosítására alkalmas adatokhoz kizárólag az adminisztrátorok férnek hozzá.
