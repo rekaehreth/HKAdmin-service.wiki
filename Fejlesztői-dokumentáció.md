@@ -34,13 +34,13 @@
 # Nem funkcionális követelmények
 ## Termék követelmények: 
 ### Hatékonyság (teljesítmény, méret): 
-- Jelentéktelen terhelés a processzor, memória és háttértár részére
+- A szoftver nem haszál jelentős mértékű erőforrást (processzor, memória, háttértár)
 - A szoftver eléréséhez és használatához internetkapcsolat szükséges (a kényelmes használathoz ajánlott minimum: 3 Mbps) 
 ### Megbízhatóság
 - Szabványos használat esetén nem fordul elő hibajelenség, nem jelenik meg hibaüzenet
 - Hibás emberi bevitel esetén hibaüzenet és a bevitel megismétlése
 ### Biztonság
-- A JWT autentikáció segítségével biztosított, hogy egy felhasználó adataihoz csak a bejelentkezett felhasználó férhessen hozzá
+- Autentikáció segítségével biztosított, hogy egy felhasználó adataihoz csak az arra jogosult felhasználó férhessen hozzá
 - A felhasználók jelszavai az adatbázisban titkosítva kerülnek mentésre
 - Megfelelő jogosultság, szerepkör nélkül a felhasználó nem láthatja másik felhasználó adatait
 - Megfelelő jogosultság, szerepkör nélkül a felhasználó nem láthatja a sajátjától eltérő pénzügyi adminisztráció részleteit
@@ -48,14 +48,16 @@
 - A legtöbb böngészővel és interneteléréssel rendelkező személyi számítógépen és mobiltelefonon biztosított a használat
 - Nem igényel külön telepítést, azonnal használható
 ### Felhasználhatóság: 
+- Esztétikus, intuitív felhasználói felület
 - Intuitív felhasználói felület, megfelelő instrukciókkal
 - Külön felhasználói leírás vagy segédlet nem szükséges a használatához
-## Menedzselési követelmények: 
+## Technikai követelmények: 
 ### Környezeti:
 - Az adatok tárolását egy MySQL adatbázis biztosítja
 - A szerver és az adatbázis közötti kapcsolat a TypeORM keretrendszer segítségével került megvalósításra
 - A NodeJS alapú szerver NestJS keretrendszert használ
-- A kliens kiszolgálása Apache webserveren keresztül történik, a tesztelés az Angular CLI által nyújtott virtuális gépen történt
+- A kliens Angular keretrendsyer segítségével került lefejlesztésre
+- A kliens kiszolgálása Apache webserveren keresztül történik, a tesztelés az Angular CLI által nyújtott eszközökkel történt
 ### Működési:
 - A szoftver folyamatos futás és rendelkezésre állás melletti gyakori, rövid idejű használatra lett optimalizálva
 - A szoftver egyszerre nagyjából 100 regisztrált felhasználó által történő egyidejű használatra lett felkészítve
@@ -63,10 +65,14 @@
 ### Fejlesztési: 
 - Fejlesztés módszertana: Waterfall agilis elemekkel kiegészítve (pánik, halogatás és káosz) 
     - Issue tracking a GitHub verziókövető platform segítségével
-    - Git verziókövetés 
+    - Git verziókövetés GitHub platform segítségével
     - Continuous Integration a GitHub Actions szolgáltatás használatával
 - Fejlesztés nyelve: TypeScript 
 - Felhasznált könyvtárak: 
+    - Szerver
+        - 
+    - Kliens
+        - 
     - TypeORM
     - Angular
     - Material
