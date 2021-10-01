@@ -69,10 +69,8 @@
     - Continuous Integration a GitHub Actions szolgáltatás használatával
 - Fejlesztés nyelve: TypeScript 
 - Felhasznált könyvtárak: 
-    - Szerver
-        - 
-    - Kliens
-        - 
+    - Szerver:
+    - Kliens:
     - TypeORM
     - Angular
     - Material
