@@ -5,6 +5,15 @@
 - a tesztelési tervet és a tesztelés eredményeit.
 
 # Specifikáció
+## Fogalomtár
+- Edzés: Meghirdetett időpont, amelyhez helyszín, illetve edzőcsoportok tartoznak. A korcsolyázók jelentkezhetnek a csoportjuk számára meghirdetett edzésekre, az edzők elvállalhatják a csoportjaik oktatását az adott edzésre. 
+- Felhasználó: Az alkalmazás bejelentkezett, és be nem jelentkezett felhasználói. 
+- Korcsolyázó: Olyan felhasználó, aki jelentkezhet, majd részt vehet az edzéseken. Hozzá lehet adni csoportokhoz, ezután a saját csoportjai számára meghirdetett edzéseken vehet részt.
+- Edző: Olyan felhasználó, aki létrehozhat edzéseket a hozzá tartozó csoportoknak, elvállalhatja edzések megtartását. Hozzá lehet rendelni csoportokhoz, ezután látja a csoport tagjait, és adminisztrálhatja a részvételüket az edzéseken. 
+- Adminisztrátor: Olyan felhasználó, aki létrehozhat, módosíthat, törölhet edzéseket, és csoportokat. Módosíthatja felhasználók jogait, minden résztvevőt adminisztrálhat edzéseken. 
+- Csoport: Hasonló tudásszintű és korú korcsolyázók csoportja (pl. felnőtt tanfolyam, jégtánc utánpótlás, ...).A korcsolyázók csak azokra az edzésekre tudnak jelentkezni, amelyekhez hozzá van rendelve az edzőcsoportjuk. Edzőcsoportokhoz tartozhat egy, vagy több edző, akik elvállalhatják a meghirdetett edzések megtartását.
+- Jelentkezés edzésre: 
+- Edzés elvállalása: 
 ## Funkcionális követelmények
 ### User stories
 #### Általános
